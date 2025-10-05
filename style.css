@@ -1,0 +1,108 @@
+body {
+    background-image: url('https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+.weather-icon-container {
+    margin: 1rem 0;
+}
+
+#weatherIcon {
+    width: 100px;
+    height: 100px;
+}
+
+.weather-detail {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.weather-detail i {
+    margin-right: 0.5rem;
+    font-size: 1.3rem;
+}
+
+#temperature {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+#weatherDescription {
+    text-transform: capitalize;
+    color: #6c757d;
+}
+
+.btn-primary {
+    background-color: #5c9ce6;
+    border-color: #5c9ce6;
+}
+
+.btn-primary:hover {
+    background-color: #4a8ad6;
+    border-color: #4a8ad6;
+}
+
+/* Suggestions styling */
+.suggestions-container {
+    position: relative;
+    width: 100%;
+}
+
+.suggestion-item {
+    padding: 10px 15px;
+    background-color: white;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.suggestion-item:hover {
+    background-color: #f0f8ff;
+}
+
+/* Weather info enhancements */
+#weatherInfo {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive improvements */
+@media (max-width: 576px) {
+    .card-body {
+        padding: 1.5rem;
+    }
+    
+    #temperature {
+        font-size: 2rem;
+    }
+}

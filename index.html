@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center mt-5">
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h1 class="text-center mb-4">Weather App</h1>
+                        
+                        <!-- Search Form -->
+                        <div class="input-group mb-3">
+                            <input type="text" id="cityInput" class="form-control" placeholder="Enter city name">
+                            <button class="btn btn-primary" type="button" id="searchBtn">Search</button>
+                        </div>
+                        
+                        <!-- City Suggestions -->
+                        <div id="suggestions" class="suggestions-container mb-3"></div>
+                        
+                        <!-- Error Message -->
+                        <div id="errorMessage" class="alert alert-danger d-none"></div>
+                        
+                        <!-- Weather Information -->
+                        <div id="weatherInfo" class="d-none">
+                            <div class="text-center mb-3">
+                                <h2 id="cityName"></h2>
+                                <div class="weather-icon-container">
+                                    <img id="weatherIcon" src="" alt="Weather Icon">
+                                </div>
+                                <h3 id="temperature"></h3>
+                                <p id="weatherDescription" class="fs-5"></p>
+                            </div>
+                            
+                            <div class="row mt-4">
+                                <div class="col-6">
+                                    <div class="weather-detail">
+                                        <i class="bi bi-droplet-fill text-primary"></i>
+                                        <span>Humidity: </span>
+                                        <span id="humidity"></span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="weather-detail">
+                                        <i class="bi bi-wind text-primary"></i>
+                                        <span>Wind: </span>
+                                        <span id="windSpeed"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
